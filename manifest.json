@@ -1,7 +1,7 @@
 {
     "name": "The DLes",
     "short_name": "TheDLes",
-    "start_url": "/",
+    "start_url": "https://maxkruse.github.io/the-dles/",
     "display": "standalone",
     "background_color": "#ffffff",
     "theme_color": "#000000",
